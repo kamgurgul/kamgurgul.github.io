@@ -7,3 +7,41 @@ search: false
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+/* Company pages */
+.layout--splash .archive__item-body {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.layout--splash .archive__item-teaser img {
+  width: 96px;
+  height: 96px;
+  border-radius: 20px;
+}
+
+.company-details {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.4em 1.5em;
+  margin: 0 0 2em;
+
+  dt,
+  dd {
+    margin: 0;
+    font-size: 1em;
+    line-height: 1.5;
+  }
+
+  dt {
+    font-weight: bold;
+  }
+}
+
+.footer-company {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25em 1.25em;
+  margin-bottom: 1em;
+  font-size: $type-size-6;
+}

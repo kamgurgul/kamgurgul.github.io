@@ -2,9 +2,7 @@
 main:
   - title: "Projects"
     url: /projects/
-  # - title: "Sample Posts"
-  #   url: /year-archive/
-  # - title: "Sample Collections"
-  #   url: /collection-archive/
-  # - title: "Sitemap"
-  #   url: /sitemap/
+  - title: "Blog"
+    url: /blog/
+  - title: "Contact"
+    url: /contact/

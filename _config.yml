@@ -5,6 +5,20 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # `jekyll serve`. If you change this file, please restart the server process.
 
+# Company details
+#
+# Shown on the home page, the contact page and in the footer. Empty fields are
+# not rendered. Keep them identical to the business register and D-U-N-S record.
+company:
+  legal_name             : "Kamil Gurgul KG Soft"
+  owner                  : "Kamil Gurgul"
+  country                : "Poland"
+  address                : # registered address, e.g. "ul. Example 1/2, 00-000 City"
+  tax_id                 : "9930619767" # NIP
+  regon                  : # REGON
+  email                  : # address on the company domain, e.g. "contact@kgurgul.com"
+  github                 : "https://github.com/kamgurgul"
+
 # Theme Settings
 #
 # Review documentation to determine if you should use `theme` or `remote_theme`
@@ -16,11 +30,11 @@ minimal_mistakes_skin    : "dark" # "air", "aqua", "contrast", "dark", "dirt", "
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Personal blog"
+title                    : "Kamil Gurgul KG Soft"
 title_separator          : "-"
-name                     : "Kamil Gurgul"
-description              : "Blog about technologies related to Kotlin and mobile"
-url                      : # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+name                     : "Kamil Gurgul KG Soft"
+description              : "Kamil Gurgul KG Soft is a software business from Poland that builds mobile, desktop and web apps, including CPU Info and MPK Rzeszów."
+url                      : "https://kgurgul.com" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : kamgurgul # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
@@ -89,8 +103,8 @@ og_image                 : # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
+  type                   : Organization # Person or Organization (defaults to Person)
+  name                   : "Kamil Gurgul KG Soft" # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
 
 # Analytics
@@ -105,7 +119,7 @@ analytics:
 author:
   name             : "Kamil Gurgul"
   avatar           : https://avatars2.githubusercontent.com/u/6876371?s=460&v=4 # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Android Developer"
+  bio              : "Android Developer, owner of Kamil Gurgul KG Soft"
   location         : "Poland"
   email            :
   links:
@@ -139,7 +153,7 @@ footer:
       # url:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      # url:
+      url: "https://github.com/kamgurgul"
     - label: "GitLab"
       icon: "fab fa-fw fa-gitlab"
       # url:
@@ -181,6 +195,8 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - staticman.yml
+  - banner.js
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test
 keep_files:
@@ -219,7 +235,7 @@ sass:
 # Outputting
 permalink: /:categories/:title/
 paginate: 5 # amount of posts to show
-paginate_path: /page:num/
+paginate_path: /blog/page:num/
 timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 

@@ -1,3 +1,10 @@
 <!-- start custom footer snippets -->
-
+<nav class="footer-company" aria-label="Company">
+  <strong>{{ site.company.legal_name }}</strong>
+  <span>{% if site.company.address %}{{ site.company.address }}, {% endif %}{{ site.company.country }}</span>
+  {% if site.company.tax_id %}<span>NIP {{ site.company.tax_id }}</span>{% endif %}
+  {% if site.company.email %}<a href="mailto:{{ site.company.email }}">{{ site.company.email }}</a>{% endif %}
+  <a href="{{ '/contact/' | relative_url }}">Contact</a>
+  <a href="{{ '/privacy_policy/' | relative_url }}">Privacy policy</a>
+</nav>
 <!-- end custom footer snippets -->

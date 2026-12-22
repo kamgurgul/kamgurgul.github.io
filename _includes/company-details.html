@@ -1,0 +1,11 @@
+{% assign company = site.company %}
+<dl class="company-details">
+  <dt>Company</dt><dd>{{ company.legal_name }}</dd>
+  {% if company.owner %}<dt>Owner</dt><dd>{{ company.owner }}</dd>{% endif %}
+  {% if company.address %}<dt>Address</dt><dd>{{ company.address }}, {{ company.country }}</dd>{% else %}<dt>Country</dt><dd>{{ company.country }}</dd>{% endif %}
+  {% if company.tax_id %}<dt>Tax ID (NIP)</dt><dd>{{ company.tax_id }}</dd>{% endif %}
+  {% if company.regon %}<dt>REGON</dt><dd>{{ company.regon }}</dd>{% endif %}
+  {% if company.email %}<dt>Email</dt><dd><a href="mailto:{{ company.email }}">{{ company.email }}</a></dd>{% endif %}
+  <dt>Website</dt><dd><a href="{{ '/' | absolute_url }}">{{ site.url | remove: 'https://' }}</a></dd>
+  <dt>GitHub</dt><dd><a href="{{ company.github }}">{{ company.github | remove: 'https://' }}</a></dd>
+</dl>

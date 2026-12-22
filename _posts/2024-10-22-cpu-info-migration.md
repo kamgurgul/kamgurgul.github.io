@@ -20,13 +20,7 @@ These initial successes pushed me to expand the app beyond a single device type.
 
 ---
 
-### 2. Tools and key architectural shifts
-
-TODO
-
----
-
-### 3. Expansion to Additional Platforms
+### 2. Expansion to Additional Platforms
 
 With CPU Info’s Android base solidified, I decided it was time to bring the same functionality to other devices. My solution was to leverage **Kotlin Multiplatform (KMP)** and reorganize the project into shared modules:
 
@@ -50,25 +44,18 @@ With CPU Info’s Android base solidified, I decided it was time to bring the sa
 
 ---
 
-### 4. Challenges
+### 3. Challenges
 
 1. **Feature Parity Across Platforms**: Creating a smooth user experience on iOS, Android, desktop, and Web forced me to write platform-specific providers for certain system-level details.
 2. **Evolving Toolchains**: Early adopters of Compose Multiplatform faced frequent changes; I had to adapt quickly whenever APIs shifted.
 3. **Full-Fledged CI**: Maintaining test coverage and build pipelines for so many targets was complex, but the end result was a stable, well-tested product.
-4. TODO
 
 ---
 
-### 5. Looking Ahead
+### 4. Looking Ahead
 
 I’m excited about what’s next:
 
 - Deeper hardware detection.
 - Possible additions like performance profiling and CPU benchmarking.
 - Additional hardware targets (like Android Auto) or unusual form factors that can benefit from CPU Info’s robust detection capabilities.
-
----
-
-### 6. Conclusion
-
-TODO

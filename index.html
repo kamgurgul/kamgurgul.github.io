@@ -1,4 +1,47 @@
 ---
-layout: home
-author_profile: true
+layout: splash
+header:
+  overlay_color: "#1b1f27"
+  actions:
+    - label: "See the projects"
+      url: /projects/
+    - label: "Contact"
+      url: /contact/
+excerpt: "Mobile, desktop and web apps built with Kotlin."
+apps:
+  - title: "CPU Info"
+    image_path: /assets/images/projects/cpu-info.jpg
+    alt: "CPU Info app icon"
+    excerpt: "Shows what is inside your device: processor, graphics, memory, storage, display, sensors and battery. Runs on phones, tablets, watches, TVs and computers."
+    url: /projects/#cpu-info
+    btn_label: "About CPU Info"
+    btn_class: "btn--primary"
+  - title: "MPK Rzeszów"
+    image_path: /assets/images/projects/mpk-rzeszow.jpg
+    alt: "MPK Rzeszów app icon"
+    excerpt: "Live bus positions, stops and departure times for public transport in Rzeszów, Poland. An unofficial app for Android and iOS."
+    url: /projects/#mpk-rzeszów
+    btn_label: "About MPK Rzeszów"
+    btn_class: "btn--primary"
+  - title: "Open KSeF"
+    image_path: /assets/images/projects/open-ksef.png
+    alt: "Open KSeF logo"
+    excerpt: "An open source client for KSeF, the Polish national e-invoicing system, for Android, iOS and desktop. In development."
+    url: /projects/#open-ksef
+    btn_label: "About Open KSeF"
+    btn_class: "btn--primary"
 ---
+
+<h2>Our apps</h2>
+
+{% include feature_row id="apps" %}
+
+<h2>About the company</h2>
+
+<p>{{ site.company.legal_name }} is a software business based in {{ site.company.country }} and run by {{ site.company.owner }}. We design, build and publish our own apps, and maintain them on the App Store, Google Play and other stores.</p>
+
+<p>Most of our work uses Kotlin Multiplatform and Compose Multiplatform, so one codebase can serve Android, iOS, desktop and the web. Much of it is open source, and we write about it on the <a href="{{ '/blog/' | relative_url }}">blog</a>.</p>
+
+<h2>Company details</h2>
+
+{% include company-details.html %}

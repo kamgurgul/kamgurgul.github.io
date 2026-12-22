@@ -126,6 +126,9 @@
     "@context": "https://schema.org",
     {% if site.social.type == "Organization" %}
       "@type": "Organization",
+      "name": {{ site.social.name | default: site.name | jsonify }},{% if site.company.legal_name %}
+      "legalName": {{ site.company.legal_name | jsonify }},{% endif %}{% if site.company.email %}
+      "email": {{ site.company.email | jsonify }},{% endif %}
       "url": {{ '/' | absolute_url | jsonify }}{% if site.og_image %},
       "logo": {{ site_og_image | jsonify }}{% endif %}
     {% else %}
